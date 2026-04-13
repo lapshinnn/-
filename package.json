@@ -1,0 +1,19 @@
+{
+  "name": "lider-diplom",
+  "version": "1.0.0",
+  "description": "Construction store website for ООО \"Лидер\"",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "preview": "turbo run preview",
+    "lint": "turbo run lint",
+    "test": "turbo run test"
+  },
+  "devDependencies": {
+    "turbo": "^1.10.0"
+  }
+}
