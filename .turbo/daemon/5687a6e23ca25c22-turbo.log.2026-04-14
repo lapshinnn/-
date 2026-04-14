@@ -21,3 +21,48 @@
 2026-04-14T09:43:09.232780Z  WARN daemon_server: turborepo_lib::commands::daemon: daemon already running
 2026-04-14T09:43:09.263254Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\1.cookie"), AnchoredSystemPathBuf(".turbo\\cookies\\.turbo-cookie"), AnchoredSystemPathBuf(".turbo"), AnchoredSystemPathBuf(".turbo\\cookies")}
 2026-04-14T09:43:09.263284Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-04-14T09:43:09.756895Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\5687a6e23ca25c22-turbo.log.2026-04-14")}
+2026-04-14T09:43:09.756916Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-04-14T09:43:12.152442Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\shared-types\\.tsbuildinfo"), AnchoredSystemPathBuf("packages\\frontend\\vite.config.ts.timestamp-1776159792122-46d8bf652b0ec8.mjs"), AnchoredSystemPathBuf("packages\\frontend")}
+2026-04-14T09:43:12.152464Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@lider-diplom/frontend"), path: AnchoredSystemPathBuf("packages\\frontend") }, WorkspacePackage { name: Other("shared-types"), path: AnchoredSystemPathBuf("packages\\shared-types") }}))
+2026-04-14T09:43:12.358206Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\frontend"), AnchoredSystemPathBuf("packages\\frontend\\vite.config.ts.timestamp-1776159792122-46d8bf652b0ec8.mjs")}
+2026-04-14T09:43:12.358221Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@lider-diplom/frontend"), path: AnchoredSystemPathBuf("packages\\frontend") }}))
+2026-04-14T09:43:12.358280Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-04-14T09:43:34.358368Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules\\.package-lock.json"), AnchoredSystemPathBuf("package-lock.json")}
+2026-04-14T09:43:34.358379Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-04-14T09:43:39.254694Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\2.cookie")}
+2026-04-14T09:43:39.254707Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-04-14T09:43:40.048718Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\frontend\\vite.config.ts.timestamp-1776159820019-88ec9dc6f84ed.mjs"), AnchoredSystemPathBuf("packages\\frontend")}
+2026-04-14T09:43:40.048743Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@lider-diplom/frontend"), path: AnchoredSystemPathBuf("packages\\frontend") }}))
+2026-04-14T09:43:40.195226Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-04-14T09:43:40.195306Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\frontend"), AnchoredSystemPathBuf("packages\\frontend\\vite.config.ts.timestamp-1776159820019-88ec9dc6f84ed.mjs")}
+2026-04-14T09:43:40.195311Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@lider-diplom/frontend"), path: AnchoredSystemPathBuf("packages\\frontend") }}))
+2026-04-14T09:43:40.195364Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-04-14T09:44:12.361634Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("node_modules\\.package-lock.json"), AnchoredSystemPathBuf("package-lock.json")}
+2026-04-14T09:44:12.361651Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-04-14T09:44:15.349638Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies"), AnchoredSystemPathBuf(".turbo\\cookies\\3.cookie")}
+2026-04-14T09:44:15.349651Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-04-14T09:44:16.261854Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\frontend"), AnchoredSystemPathBuf("packages\\frontend\\vite.config.ts.timestamp-1776159856155-4fb655cd9393f.mjs")}
+2026-04-14T09:44:16.261866Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@lider-diplom/frontend"), path: AnchoredSystemPathBuf("packages\\frontend") }}))
+2026-04-14T09:44:16.328258Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-04-14T09:48:42.553974Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\4.cookie")}
+2026-04-14T09:48:42.553987Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-04-14T09:48:43.961115Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\frontend"), AnchoredSystemPathBuf("packages\\frontend\\vite.config.ts.timestamp-1776160123940-24f17a329cceb.mjs")}
+2026-04-14T09:48:43.961134Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@lider-diplom/frontend"), path: AnchoredSystemPathBuf("packages\\frontend") }}))
+2026-04-14T09:48:44.135766Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-04-14T09:48:44.135883Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\frontend"), AnchoredSystemPathBuf("packages\\frontend\\vite.config.ts.timestamp-1776160123940-24f17a329cceb.mjs")}
+2026-04-14T09:48:44.135893Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@lider-diplom/frontend"), path: AnchoredSystemPathBuf("packages\\frontend") }}))
+2026-04-14T09:48:44.135972Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
+2026-04-14T09:48:47.949461Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies")}
+2026-04-14T09:48:47.949474Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-04-14T09:48:48.047680Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\daemon\\5687a6e23ca25c22-turbo.log.2026-04-14")}
+2026-04-14T09:48:48.047693Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-04-14T09:55:42.748807Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies\\5.cookie")}
+2026-04-14T09:55:42.748828Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-04-14T09:55:44.054389Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf(".turbo\\cookies")}
+2026-04-14T09:55:44.054407Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Root, path: AnchoredSystemPathBuf("") }}))
+2026-04-14T09:55:44.147416Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\frontend\\vite.config.ts.timestamp-1776160544091-f4b1d1ce968db8.mjs"), AnchoredSystemPathBuf("packages\\frontend")}
+2026-04-14T09:55:44.147433Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@lider-diplom/frontend"), path: AnchoredSystemPathBuf("packages\\frontend") }}))
+2026-04-14T09:55:44.256219Z  WARN turborepo_lib::package_changes_watcher: changed_files: {AnchoredSystemPathBuf("packages\\frontend\\vite.config.ts.timestamp-1776160544091-f4b1d1ce968db8.mjs"), AnchoredSystemPathBuf("packages\\frontend")}
+2026-04-14T09:55:44.256237Z  WARN turborepo_lib::package_changes_watcher: changed_packages: Ok(Some({WorkspacePackage { name: Other("@lider-diplom/frontend"), path: AnchoredSystemPathBuf("packages\\frontend") }}))
+2026-04-14T09:55:44.256308Z  WARN turborepo_lib::package_changes_watcher: hashes are the same, no need to rerun
