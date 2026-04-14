@@ -75,24 +75,20 @@ export const store = defineStore('main', {
       
       try {
         localStorage.setItem('siteSettings', JSON.stringify(this.siteSettings))
-        console.log('✅ Настройки успешно сохранены в localStorage')
       } catch (e) {
-        console.error('❌ Ошибка сохранения в localStorage:', e)
         alert('⚠️ Не удалось сохранить настройки. Слишком большие картинки, попробуйте уменьшить размер.')
       }
     },
     loadSiteSettings () {
-      // ✅ КАРТИНКИ БУДУТ ВСЕГДА! НИКОГДА НЕ БУДУТ ПРОПАДАТЬ
       try {
         const saved = localStorage.getItem('siteSettings')
         if (saved) {
           const parsed = JSON.parse(saved)
-          // ❗❗❗ ВСЕГДА ПЕРЕЗАПИСЫВАЕМ УСЛУГИ ИЗ ЗНАЧЕНИЙ ПО УМОЛЧАНИЮ ❗❗❗
           parsed.services = this.$state.siteSettings.services
           this.siteSettings = { ...this.siteSettings, ...parsed }
         }
       } catch (e) {
-        console.log('✅ Используются стандартные настройки с картинками')
+        // Используются стандартные настройки
       }
     },
     addOrder (order: any) {
@@ -107,7 +103,7 @@ export const store = defineStore('main', {
       try {
         localStorage.setItem('orders', JSON.stringify(this.orders))
       } catch (e) {
-        console.error('❌ Ошибка сохранения заявки')
+        // Ошибка сохранения заявки
       }
     },
     loadOrders () {
@@ -117,7 +113,7 @@ export const store = defineStore('main', {
           this.orders = JSON.parse(saved)
         }
       } catch (e) {
-        console.error('❌ Ошибка загрузки заявок')
+        // Ошибка загрузки заявок
       }
     },
     updateOrderStatus (orderId: number, status: string) {

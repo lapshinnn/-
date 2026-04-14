@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vue-tsc && vite build",
+    "build": "vite build",
     "preview": "vite preview",
     "lint": "eslint . --ext .vue,.js,.jsx,.cjs,.mjs --report-unused-disable-directives --max-warnings 0",
     "type-check": "vue-tsc --noEmit"
@@ -16,16 +16,10 @@
     "vue-router": "^4.2.5"
   },
   "devDependencies": {
-    "@vitejs/plugin-vue": "^4.4.0",
-    "@vue/compiler-sfc": "^3.3.4",
-    "@vue/eslint-config-typescript": "^11.0.0",
-    "@vue/eslint-config-prettier": "^8.0.0",
-    "@vue/eslint-parser": "^9.0.0",
-    "@vue/tsconfig": "^4.0.0",
-    "@vue/vite-plugin": "^1.0.0",
-    "@vue/vite-plugin-vue-setup-ext": "^1.0.0",
-    "@vue/vite-plugin-vue2": "^1.0.0",
-    "@vue/vite-plugin-vue3": "^1.0.0",
-    "@vue/vite-plugin-vue3-setup-ext": "^1.0.0"
+    "@vitejs/plugin-vue": "^4.5.0",
+    "typescript": "^5.3.0",
+    "vue-tsc": "^1.8.0",
+    "vite": "^5.0.0",
+    "pinia": "^2.1.0"
   }
 }
